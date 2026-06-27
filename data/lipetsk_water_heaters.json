@@ -119,6 +119,134 @@
       "cheapest_model": "AquaVerso ER V",
       "cheapest_price_rub": 6105,
       "store": "Лемана ПРО"
+    },
+    "80_l": {
+      "cheapest_model": "EDISSON ER 80 V",
+      "cheapest_price_rub": 6105,
+      "store": "Кувалда.ру",
+      "note": "также 7 890 ₽ в ДоброСтрой (12 шт, подтверждённое наличие)"
+    }
+  },
+  "volume_80_l_for_family": {
+    "recommended_for": "семья 3–4 человека",
+    "note": "80 л — стандартный объём для семьи из 4 человек при душе и мытье посуды",
+    "cheapest_in_stock": [
+      {
+        "rank": 1,
+        "model": "EDISSON ER 80 V",
+        "volume_l": 80,
+        "price_rub": 6105,
+        "store": "Кувалда.ру",
+        "stock": "в наличии в 6 магазинах",
+        "address": "г. Липецк",
+        "power_kw": 1.5,
+        "tank": "эмаль"
+      },
+      {
+        "rank": 2,
+        "model": "EDISSON ER 80 V",
+        "volume_l": 80,
+        "price_rub": 7890,
+        "store": "ДоброСтрой",
+        "stock": "12 шт в наличии",
+        "address": "г. Липецк",
+        "power_kw": 1.5,
+        "tank": "эмаль"
+      },
+      {
+        "rank": 3,
+        "model": "DILWIS 80 ER",
+        "volume_l": 80,
+        "price_rub": 8074,
+        "store": "Лемана ПРО",
+        "stock": "в магазине сегодня",
+        "address": "Елецкое шоссе, 15",
+        "power_kw": 1.5,
+        "tank": "эмаль"
+      },
+      {
+        "rank": 4,
+        "model": "EDISSON ER 80 V",
+        "volume_l": 80,
+        "price_rub": 8760,
+        "store": "Термомир",
+        "stock": "в каталоге",
+        "address": "г. Липецк",
+        "power_kw": 1.5,
+        "tank": "эмаль"
+      },
+      {
+        "rank": 5,
+        "model": "Ariston Superlux NTS 80V SU",
+        "volume_l": 80,
+        "price_rub": 9700,
+        "store": "СтройМаркет",
+        "stock": "в наличии",
+        "address": "ш. Лебедянское, 1В; пр. Товарный, 3",
+        "power_kw": 1.5,
+        "tank": "эмаль"
+      },
+      {
+        "rank": 6,
+        "model": "Ballu BWH/S 80 Primex",
+        "volume_l": 80,
+        "price_rub": 9901,
+        "store": "ДоброСтрой",
+        "stock": "3 шт в наличии",
+        "address": "г. Липецк",
+        "power_kw": 1.5,
+        "tank": "эмаль"
+      },
+      {
+        "rank": 7,
+        "model": "Ballu BWH/S 80",
+        "volume_l": 80,
+        "price_rub": 10250,
+        "store": "Лемана ПРО",
+        "stock": "доставка / самовывоз",
+        "address": "Елецкое шоссе, 15",
+        "power_kw": 1.5,
+        "tank": "эмаль, сухой ТЭН"
+      },
+      {
+        "rank": 8,
+        "model": "THERMEX TitaniumHeat 80 V",
+        "volume_l": 80,
+        "price_rub": 10470,
+        "store": "ДоброСтрой",
+        "stock": "4 шт в наличии",
+        "address": "г. Липецк",
+        "power_kw": 1.5,
+        "tank": "биостеклофарфор"
+      },
+      {
+        "rank": 9,
+        "model": "Haier ES80V-C1",
+        "volume_l": 80,
+        "price_rub": 10450,
+        "store": "Термомир",
+        "stock": "в каталоге",
+        "address": "г. Липецк",
+        "power_kw": 1.5,
+        "tank": "эмаль"
+      },
+      {
+        "rank": 10,
+        "model": "Zanussi ZWH/S 80 ORFEUS DH",
+        "volume_l": 80,
+        "price_rub": 11463,
+        "store": "СтройМаркет",
+        "stock": "в наличии (акция)",
+        "address": "ш. Лебедянское, 1В; пр. Товарный, 3",
+        "power_kw": 1.5,
+        "tank": "эмаль"
+      }
+    ],
+    "best_pick": {
+      "model": "EDISSON ER 80 V",
+      "price_rub": 7890,
+      "store": "ДоброСтрой",
+      "reason": "Лучшее соотношение цены и подтверждённого наличия (12 шт на складе)"
     }
   },
   "flow_heaters_cheapest": [
@@ -140,6 +268,8 @@
   "sources": [
     "https://lipetsk.stroy-ka.ru/catalog/interernaya-santekhnika/vodonagrevateli-i-zapchasti/vodonagrevateli/",
     "https://xn--e1afhbv7b.xn--90afqsbambik.xn--p1ai/catalog/vodogazosnabzhenie-i-kanalizatsiya/vodonagrevateli/elektricheskie-nakopitelnye-vodonagrevateli/",
-    "https://lipetsk.lemanapro.ru/catalogue/elektricheskie-vodonagrevateli-nakopitelnye/"
+    "https://lipetsk.lemanapro.ru/catalogue/elektricheskie-vodonagrevateli-nakopitelnye/",
+    "https://lipetsk.kuvalda.ru/catalog/10578/edisson/",
+    "https://lipetsk.termomir.ru/catalog/otoplenie-vodosnabzhenie/vodonagrevateli/elektricheskie-nakopitelnye-vodonagrevateli/tags/nakopitelnyy_80_litrov/"
   ]
 }
