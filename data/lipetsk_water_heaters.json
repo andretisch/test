@@ -1,0 +1,145 @@
+{
+  "city": "Липецк",
+  "researched_at": "2026-06-27",
+  "note": "Цены и наличие с сайтов магазинов Липецка. Рекомендуется уточнять актуальность перед покупкой.",
+  "cheapest_in_stock": [
+    {
+      "rank": 1,
+      "model": "EDISSON ES 30 V",
+      "type": "накопительный",
+      "volume_l": 30,
+      "price_rub": 5790,
+      "store": "ДоброСтрой",
+      "stock": "3 шт в наличии",
+      "address": "г. Липецк"
+    },
+    {
+      "rank": 2,
+      "model": "Royal Thermo RWH 15 U",
+      "type": "накопительный",
+      "volume_l": 15,
+      "price_rub": 5634,
+      "store": "Лемана ПРО",
+      "stock": "в каталоге, самовывоз",
+      "address": "Елецкое шоссе, 15"
+    },
+    {
+      "rank": 3,
+      "model": "Royal Thermo RWH 15 O",
+      "type": "накопительный",
+      "volume_l": 15,
+      "price_rub": 5681,
+      "store": "Лемана ПРО",
+      "stock": "в каталоге, самовывоз",
+      "address": "Елецкое шоссе, 15"
+    },
+    {
+      "rank": 4,
+      "model": "Metronex Kitchten MX1210A",
+      "type": "накопительный",
+      "volume_l": 10,
+      "price_rub": 5655,
+      "store": "Лемана ПРО",
+      "stock": "в каталоге, самовывоз",
+      "address": "Елецкое шоссе, 15"
+    },
+    {
+      "rank": 5,
+      "model": "AquaVerso ER V",
+      "type": "накопительный",
+      "volume_l": 55,
+      "price_rub": 6105,
+      "store": "Лемана ПРО",
+      "stock": "в каталоге, самовывоз",
+      "address": "Елецкое шоссе, 15"
+    },
+    {
+      "rank": 6,
+      "model": "EDISSON ES 30 V",
+      "type": "накопительный",
+      "volume_l": 30,
+      "price_rub": 6164,
+      "store": "СтройМаркет",
+      "stock": "в наличии",
+      "address": "ш. Лебедянское, 1В; пр. Товарный, 3"
+    },
+    {
+      "rank": 7,
+      "model": "Ballu BWH/S 50 Legacy",
+      "type": "накопительный",
+      "volume_l": 50,
+      "price_rub": 6190,
+      "store": "ДоброСтрой",
+      "stock": "3 шт в наличии",
+      "address": "г. Липецк"
+    },
+    {
+      "rank": 8,
+      "model": "Timberk Aquajet",
+      "type": "накопительный",
+      "volume_l": 10,
+      "price_rub": 6475,
+      "store": "Лемана ПРО",
+      "stock": "в каталоге, самовывоз",
+      "address": "Елецкое шоссе, 15"
+    },
+    {
+      "rank": 9,
+      "model": "EDISSON ER 50 V",
+      "type": "накопительный",
+      "volume_l": 50,
+      "price_rub": 6490,
+      "store": "ДоброСтрой",
+      "stock": "10 шт в наличии",
+      "address": "г. Липецк"
+    },
+    {
+      "rank": 10,
+      "model": "EDISSON ER 50 V",
+      "type": "накопительный",
+      "volume_l": 50,
+      "price_rub": 6563,
+      "store": "СтройМаркет",
+      "stock": "в наличии",
+      "address": "ш. Лебедянское, 1В; пр. Товарный, 3"
+    }
+  ],
+  "by_volume": {
+    "30_l": {
+      "cheapest_model": "EDISSON ES 30 V",
+      "cheapest_price_rub": 5790,
+      "store": "ДоброСтрой"
+    },
+    "50_l": {
+      "cheapest_model": "Ballu BWH/S 50 Legacy",
+      "cheapest_price_rub": 6190,
+      "store": "ДоброСтрой"
+    },
+    "55_l": {
+      "cheapest_model": "AquaVerso ER V",
+      "cheapest_price_rub": 6105,
+      "store": "Лемана ПРО"
+    }
+  },
+  "flow_heaters_cheapest": [
+    {
+      "model": "EDISSON Sistem 600",
+      "type": "проточный",
+      "price_rub": 2390,
+      "store": "Edisson Online (Липецк)",
+      "note": "онлайн-маркетплейс"
+    },
+    {
+      "model": "Royal Thermo Smartfix TS 5.5 кВт",
+      "type": "проточный",
+      "price_rub": 3083,
+      "store": "Лемана ПРО",
+      "address": "Елецкое шоссе, 15"
+    }
+  ],
+  "sources": [
+    "https://lipetsk.stroy-ka.ru/catalog/interernaya-santekhnika/vodonagrevateli-i-zapchasti/vodonagrevateli/",
+    "https://xn--e1afhbv7b.xn--90afqsbambik.xn--p1ai/catalog/vodogazosnabzhenie-i-kanalizatsiya/vodonagrevateli/elektricheskie-nakopitelnye-vodonagrevateli/",
+    "https://lipetsk.lemanapro.ru/catalogue/elektricheskie-vodonagrevateli-nakopitelnye/"
+  ]
+}
