@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none" role="img" aria-label="%>71;>: 4 =0 2,3 <5B@0">
+  <rect width="480" height="320" fill="#e8d9c0"/>
+  <ellipse cx="240" cy="268" rx="190" ry="22" fill="#cbb892"/>
+  <path d="M0 250h480" stroke="#4d6b45" stroke-width="8"/>
+  <path d="M40 250 C80 210 70 180 110 250" fill="#3a5a3a"/>
+  <path d="M370 250 C410 200 430 170 450 250" fill="#2f4a34"/>
+  <path d="M78 236 L240 92 L402 236 Z" fill="#5c5348"/>
+  <path d="M92 228 L240 108 L388 228 Z" fill="#7a7268"/>
+  <rect x="108" y="168" width="264" height="92" fill="#c4a06a"/>
+  <path stroke="#a67c4e" stroke-width="3" d="M108 186h264M108 204h264M108 222h264M108 240h264"/>
+  <rect x="128" y="188" width="44" height="72" fill="#3c2a1e"/>
+  <rect x="214" y="196" width="48" height="40" fill="#dce8e4" stroke="#3c2a1e" stroke-width="4"/>
+  <path stroke="#3c2a1e" stroke-width="2" d="M238 196v40M214 216h48"/>
+  <rect x="108" y="258" width="28" height="8" fill="#5c4030"/>
+  <rect x="344" y="258" width="28" height="8" fill="#5c4030"/>
+</svg>

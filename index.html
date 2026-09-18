@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Полесье — бытовка на дачу под ключ</title>
+    <meta name="description" content="Готовые дачные бытовки с производства в Подмосковье: хозблок, жилая 6×2,3, с верандой и санузлом. Доставка манипулятором, установка на блоки в день приезда.">
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Spectral:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <a class="skip" href="#catalog">К каталогу</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">
+          <img src="assets/logo.svg" alt="">
+          Полесье
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+        <nav class="nav" id="site-nav">
+          <a href="#catalog">Каталог</a>
+          <a href="#builder">Собрать</a>
+          <a href="#delivery">Доставка</a>
+          <a href="#faq">Вопросы</a>
+          <a href="#order">Заявка</a>
+          <a class="phone" href="tel:+74951234567">+7 495 123-45-67</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="wrap hero">
+        <div>
+          <p class="eyebrow">Производство в Подмосковье</p>
+          <h1>Бытовка на дачу — тёплая, готовая, без стройки на участке</h1>
+          <p class="lede">Собираем на цехе, привозим манипулятором, ставим на блоки в день доставки. Оплата после выгрузки.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#catalog">Смотреть модели</a>
+            <a class="btn btn-ghost" href="#builder">Посчитать комплектацию</a>
+          </div>
+          <div class="stats">
+            <div><b>от 64 900 ₽</b><span>хозблок 4×2,3</span></div>
+            <div><b>1–7 дней</b><span>срок изготовления</span></div>
+            <div><b>до 200 км</b><span>доставка от цеха</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/hero.svg" alt="Деревянная бытовка на дачном участке среди грядок и яблони">
+        </div>
+      </section>
+
+      <section class="section" id="why">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker">01 — зачем</p>
+              <h2>Не вагончик с рынка, а жилой модуль</h2>
+            </div>
+          </div>
+          <div class="why-grid">
+            <article class="why-item">
+              <h3>Каркас и лыжи</h3>
+              <p class="muted">Нижний брус 100×100, стойки 50×50, пол на лагах. Бытовка едет на собственных лыжах и не ломается при разгрузке.</p>
+            </article>
+            <article class="why-item">
+              <h3>Утепление по кругу</h3>
+              <p class="muted">Пол, стены и крыша — минвата 50, 100 или 150 мм плюс пароизоляция. Весной можно ночевать без обогревателя.</p>
+            </article>
+            <article class="why-item">
+              <h3>Окна и дверь где нужно</h3>
+              <p class="muted">Расстановку окон и двери делаем по схеме участка: к грядкам, к бане или к забору соседа.</p>
+            </article>
+            <article class="why-item">
+              <h3>Без предоплаты на участке</h3>
+              <p class="muted">Наличка — после выгрузки и установки. Безнал — счёт, затем производство и доставка в оговорённый день.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="catalog">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker">02 — каталог</p>
+              <h2>Шесть готовых бытовок</h2>
+            </div>
+            <div class="filters" id="filters" role="group" aria-label="Фильтр моделей">
+              <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">Все</button>
+              <button class="chip" type="button" data-filter="wood" aria-pressed="false">Дерево</button>
+              <button class="chip" type="button" data-filter="live" aria-pressed="false">Для жилья</button>
+              <button class="chip" type="button" data-filter="storage" aria-pressed="false">Хозблок</button>
+            </div>
+          </div>
+          <div class="catalog-grid" id="catalog-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="builder">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker">03 — сборка</p>
+              <h2>Соберите свою и сразу увидите цену</h2>
+            </div>
+          </div>
+          <div class="builder">
+            <form class="panel" id="builder-form">
+              <div class="field">
+                <label for="length">Длина</label>
+                <select id="length" name="length">
+                  <option value="4">4 м</option>
+                  <option value="5">5 м</option>
+                  <option value="6" selected>6 м</option>
+                  <option value="7">7 м</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="width">Ширина</label>
+                <select id="width" name="width">
+                  <option value="2.3" selected>2,3 м</option>
+                  <option value="2.4">2,4 м</option>
+                  <option value="3">3,0 м</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="insulation">Утепление</label>
+                <select id="insulation" name="insulation">
+                  <option value="50" selected>50 мм — дачный сезон</option>
+                  <option value="100">100 мм — весна / осень</option>
+                  <option value="150">150 мм — зима с печкой</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="exterior">Снаружи</label>
+                <select id="exterior" name="exterior">
+                  <option value="vagonka" selected>евровагонка С</option>
+                  <option value="brus">имитация бруса</option>
+                  <option value="proflist">профлист</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="interior">Внутри</label>
+                <select id="interior" name="interior">
+                  <option value="dvp">ДВП</option>
+                  <option value="osb">OSB</option>
+                  <option value="vagonka" selected>вагонка</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="layout">Планировка</label>
+                <select id="layout" name="layout">
+                  <option value="open" selected>одна комната</option>
+                  <option value="rooms">две комнаты</option>
+                  <option value="veranda">с верандой</option>
+                  <option value="bath">с санузлом</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="windows">Окна</label>
+                <select id="windows" name="windows">
+                  <option value="1">1 окно</option>
+                  <option value="2" selected>2 окна</option>
+                  <option value="3">3 окна</option>
+                </select>
+              </div>
+              <label class="check"><input type="checkbox" id="pvc" name="pvc"> ПВХ вместо деревянных, +3 500 ₽ за окно</label>
+              <label class="check"><input type="checkbox" id="electricity" name="electricity"> Электрика: щиток, розетки, свет — 18 500 ₽</label>
+              <label class="check"><input type="checkbox" id="porch" name="porch"> Крыльцо со ступеньками — 12 000 ₽</label>
+              <div class="field">
+                <label for="km">Километры от производства (Люберцы)</label>
+                <input type="number" id="km" name="km" min="0" max="200" value="40">
+              </div>
+            </form>
+            <aside class="summary" aria-live="polite">
+              <p class="eyebrow" style="color:#e8d9c0">Итого на участке</p>
+              <div class="price" id="total-price">0 ₽</div>
+              <p>бытовка <b id="build-price">0 ₽</b></p>
+              <p>доставка <b id="delivery-price">0 ₽</b></p>
+              <p id="build-spec" class="muted" style="color:#d4c4aa"></p>
+              <div class="plan" id="plan"></div>
+              <a class="btn btn-primary" href="#order" style="margin-top:16px;background:#c47a3a">Оставить заявку</a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="delivery">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker">04 — доставка</p>
+              <h2>Манипулятор, блоки и ступеньки</h2>
+            </div>
+          </div>
+          <div class="delivery-grid">
+            <article class="panel">
+              <h3>Куда едем</h3>
+              <p class="muted">Москва и МО, Владимирская, Тульская, Калужская, Рязанская области. Не дальше 200 км от цеха.</p>
+              <p>До 60 км — 14 000 ₽. Дальше — 130 ₽/км. Внутрь ТТК дороже, считаем отдельно.</p>
+            </article>
+            <article class="panel">
+              <h3>Как ставим</h3>
+              <p class="muted">Шесть бетонных блоков в подарок, выгрузка манипулятором, проверка двери и окон на месте. Свайный фундамент — по желанию.</p>
+              <p>Нужен заезд шириной от 3 метров и место развернуться. Если узко — собираем на участке.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker">05 — коротко</p>
+              <h2>Частые вопросы</h2>
+            </div>
+          </div>
+          <div class="faq-list">
+            <details open>
+              <summary>Нужен ли фундамент?</summary>
+              <p class="muted">Для сезонной бытовки хватает блоков на выровненную площадку. Для зимы и ширины 3 м лучше сваи.</p>
+            </details>
+            <details>
+              <summary>Можно ли жить зимой?</summary>
+              <p class="muted">С утеплителем 150 мм, тамбуром и печью — да. Модель «С санузлом» как раз для этого.</p>
+            </details>
+            <details>
+              <summary>Что с документами?</summary>
+              <p class="muted">Бытовка — не капитальное строение. Разрешение на строительство обычно не нужно, но уточняйте правила СНТ.</p>
+            </details>
+            <details>
+              <summary>Как оплачивать?</summary>
+              <p class="muted">Наличные после установки или счёт на юрлицо / самозанятого. Предоплата на участке не нужна.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="order">
+        <div class="wrap split">
+          <div>
+            <p class="kicker">06 — заявка</p>
+            <h2>Напишите участок — пришлём срок и точную цену выгрузки</h2>
+            <p class="lede">Звоним в тот же день. Если не дозвонились, приходит сообщение в WhatsApp.</p>
+          </div>
+          <form class="order-form" id="order-form" novalidate>
+            <div class="field">
+              <label for="name">Имя</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
+            </div>
+            <div class="field">
+              <label for="place">Населённый пункт</label>
+              <input id="place" name="place" type="text" placeholder="Чехов, СНТ Берёзка">
+            </div>
+            <div class="field">
+              <label for="model">Модель</label>
+              <select id="model" name="model">
+                <option value="hozblok">Хозблок 4×2,3</option>
+                <option value="dachnaya">Дачная 6×2,3</option>
+                <option value="veranda">С верандой</option>
+                <option value="sanuzel">С санузлом</option>
+                <option value="dvuhkomnatnaya">Две комнаты</option>
+                <option value="metall">Блок-контейнер</option>
+              </select>
+            </div>
+            <input type="hidden" id="order-config" name="config">
+            <div class="field">
+              <label for="comment">Комментарий</label>
+              <textarea id="comment" name="comment" placeholder="Нужна бытовка к майским, узкий заезд"></textarea>
+            </div>
+            <p class="error" id="form-error" role="alert"></p>
+            <button class="btn btn-primary" type="submit">Отправить заявку</button>
+            <div class="success" id="order-success"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Полесье, производство бытовок. Люберцы / Марусино.</p>
+        <p>Цены ориентировочные, без НДС. Не оферта.</p>
+      </div>
+    </footer>
+
+    <script src="js/catalog.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

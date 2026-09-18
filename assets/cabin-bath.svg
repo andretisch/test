@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none" role="img" aria-label="KB>2:0 A A0=C7;><">
+  <rect width="480" height="320" fill="#e8d9c0"/>
+  <ellipse cx="240" cy="270" rx="205" ry="22" fill="#cbb892"/>
+  <path d="M0 252h480" stroke="#4d6b45" stroke-width="10"/>
+  <path d="M40 244 L240 64 L440 244 Z" fill="#4a3f36"/>
+  <path d="M60 232 L240 86 L420 232 Z" fill="#6a5c50"/>
+  <rect x="68" y="160" width="344" height="104" fill="#b8895a"/>
+  <path stroke="#8c6239" stroke-width="3" d="M68 178h344M68 196h344M68 214h344M68 232h344"/>
+  <rect x="86" y="184" width="40" height="80" fill="#3c2a1e"/>
+  <rect x="148" y="190" width="44" height="36" fill="#dce8e4" stroke="#3c2a1e" stroke-width="4"/>
+  <rect x="230" y="190" width="44" height="36" fill="#dce8e4" stroke="#3c2a1e" stroke-width="4"/>
+  <rect x="328" y="190" width="36" height="30" fill="#dce8e4" stroke="#3c2a1e" stroke-width="4"/>
+  <path stroke="#3c2a1e" stroke-width="2" stroke-dasharray="4 4" d="M310 160v104"/>
+  <rect x="348" y="228" width="28" height="10" fill="#7aa0c4"/>
+  <rect x="68" y="262" width="30" height="8" fill="#5c4030"/>
+  <rect x="382" y="262" width="30" height="8" fill="#5c4030"/>
+</svg>
